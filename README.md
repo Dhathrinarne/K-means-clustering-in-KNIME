@@ -1,7 +1,8 @@
 # K-Means Clustering Workflow in KNIME
-
-A KNIME workflow for performing **psychographic customer segmentation** using the **K-Means clustering algorithm**.
-
+![KNIME](https://img.shields.io/badge/KNIME-Analytics_Platform-yellowgreen?style=for-the-badge&logo=knime)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-blue?style=for-the-badge)
+![Clustering](https://img.shields.io/badge/Algorithm-K--Means-orange?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Data-Excel-success?style=for-the-badge&logo=microsoft-excel)
 ---
 
 ## 📌 Project Overview
